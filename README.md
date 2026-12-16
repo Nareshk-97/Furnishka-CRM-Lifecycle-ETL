@@ -300,7 +300,7 @@ output/analytics/
 ### Step 1: Clone the Repository
 
 ```bash
-git clone <your-private-repository-url>
+git clone https://github.com/Nareshk-97/Furnishka-CRM-Lifecycle-ETL.git
 cd Furnishka-CRM-Solution
 ```
 
